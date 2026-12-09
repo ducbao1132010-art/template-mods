@@ -2,8 +2,9 @@ name: Build Geode Mod
 on: [push, workflow_dispatch]
 jobs:
   build:
-    uses: geode-sdk/build-geode-mod/.github/workflows/build.yml@main
+    uses: geode-sdk/build-geode-mod/.github/workflows/build.yml@v4
     with:
       working-directory: default
       android: true
       windows: false
+
